@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magma Soluções Digitais — Documento de Branding Estratégico</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&family=Space+Mono:ital@0;1&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0a0a;
+  --bg2: #111111;
+  --bg3: #1a1a1a;
+  --surface: #1e1e1e;
+  --border: #2a2a2a;
+  --text: #f0ede8;
+  --muted: #888;
+  --accent: #ff4d1c;
+  --accent2: #ff8c5a;
+  --gold: #e8c97e;
+  --cool: #7eb8e8;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* CAPA */
+.cover {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.cover-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 50%, #3a1a08 0%, #1a0a04 40%, #0a0a0a 100%);
+  z-index: 0;
+}
+
+.lava-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  animation: pulse 6s ease-in-out infinite alternate;
+}
+.lava-orb-1 { width: 500px; height: 500px; background: radial-gradient(circle, #ff4d1c44, transparent); top: -100px; left: -100px; animation-delay: 0s; }
+.lava-orb-2 { width: 400px; height: 400px; background: radial-gradient(circle, #ff8c1c33, transparent); bottom: -80px; right: -80px; animation-delay: -3s; }
+.lava-orb-3 { width: 300px; height: 300px; background: radial-gradient(circle, #cc2a0022, transparent); top: 50%; left: 50%; transform: translate(-50%,-50%); animation-delay: -1.5s; }
+
+@keyframes pulse {
+  from { transform: scale(1); opacity: 0.6; }
+  to { transform: scale(1.2); opacity: 1; }
+}
+.lava-orb-3 { animation: pulse2 6s ease-in-out infinite alternate; }
+@keyframes pulse2 {
+  from { transform: translate(-50%,-50%) scale(1); }
+  to { transform: translate(-50%,-50%) scale(1.3); }
+}
+
+.cover-content { position: relative; z-index: 1; max-width: 800px; }
+
+.agency-tag {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--accent2);
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  border: 1px solid #ff8c5a33;
+  display: inline-block;
+  padding: 6px 20px;
+  border-radius: 100px;
+}
+
+.cover h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.cover h1 span { color: var(--accent); }
+
+.cover-subtitle {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  color: var(--muted);
+  margin-bottom: 3rem;
+}
+
+.cover-meta {
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.meta-item { text-align: center; }
+.meta-label { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.meta-value { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1rem; color: var(--gold); }
+
+.divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  margin: 3rem auto;
+}
+
+/* LAYOUT */
+.container { max-width: 1000px; margin: 0 auto; padding: 0 2rem; }
+
+section { padding: 5rem 0; }
+
+.section-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin-bottom: 1.5rem;
+}
+
+.section-intro {
+  font-size: 1.1rem;
+  color: #aaa;
+  max-width: 600px;
+  margin-bottom: 4rem;
+  line-height: 1.8;
+}
+
+/* DIRECTION CARDS */
+.direction-card {
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  margin-bottom: 4rem;
+  overflow: hidden;
+  position: relative;
+  transition: border-color 0.3s;
+}
+
+.direction-card:hover { border-color: #444; }
+
+.direction-header {
+  padding: 2.5rem 3rem;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+.direction-number {
+  font-family: 'Syne', sans-serif;
+  font-size: 8rem;
+  font-weight: 800;
+  position: absolute;
+  right: 2rem;
+  top: -1.5rem;
+  opacity: 0.06;
+  line-height: 1;
+  color: var(--text);
+  pointer-events: none;
+}
+
+.direction-tag {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 4px 14px;
+  border-radius: 100px;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.direction-name {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+
+.direction-concept {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.direction-body { padding: 2.5rem 3rem; }
+
+.attrs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.attr-block { }
+
+.attr-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.attr-value {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.attr-value strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.slogan-block {
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-left: 3px solid currentColor;
+}
+
+.slogan-label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; font-family: 'Space Mono', monospace; }
+
+.slogan-text {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.manifesto-block {
+  border-radius: 14px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+}
+
+.manifesto-text {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #bbb;
+}
+
+/* COLOR PALETTE */
+.palette-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+.color-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.color-swatch {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.color-code {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.color-name {
+  font-size: 10px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* TYPOGRAPHY */
+.typo-demo {
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 2rem;
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+}
+
+.tags-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 4px 14px;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-family: 'Space Mono', monospace;
+  letter-spacing: 0.05em;
+}
+
+/* RISKS */
+.risk-block {
+  background: #1a0a0a;
+  border: 1px solid #3a1a1a;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.risk-label { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: #cc4444; margin-bottom: 8px; font-family: 'Space Mono', monospace; }
+.risk-text { font-size: 0.9rem; color: #cc8888; line-height: 1.6; }
+
+/* BEST 3 */
+.top3-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.top3-card {
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+.top3-rank {
+  font-family: 'Syne', sans-serif;
+  font-size: 4rem;
+  font-weight: 800;
+  opacity: 0.1;
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  line-height: 1;
+}
+
+.top3-medal {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.top3-name {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.top3-desc { font-size: 0.9rem; color: #aaa; line-height: 1.6; }
+
+/* COMPARISON TABLE */
+.comparison-table { width: 100%; border-collapse: collapse; margin: 2rem 0; font-size: 0.9rem; }
+.comparison-table th { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--border); font-family: 'Space Mono', monospace; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); font-weight: 400; }
+.comparison-table td { padding: 14px 16px; border-bottom: 1px solid #1e1e1e; color: #ccc; vertical-align: top; line-height: 1.5; }
+.comparison-table tr:last-child td { border-bottom: none; }
+.comparison-table .highlight-col { color: var(--text); font-weight: 500; }
+
+/* EXTRAS */
+.extras-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+
+.extra-card {
+  background: var(--surface);
+  border-radius: 16px;
+  padding: 1.75rem;
+  border: 1px solid var(--border);
+}
+
+.extra-icon { font-size: 1.5rem; margin-bottom: 1rem; }
+.extra-title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1rem; margin-bottom: 0.75rem; }
+.extra-desc { font-size: 0.875rem; color: #aaa; line-height: 1.6; }
+
+/* CONCLUSION */
+.conclusion-hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: radial-gradient(ellipse 70% 50% at 50% 50%, #2a0f04, #0a0a0a);
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  margin-top: 2rem;
+}
+
+.conclusion-hero blockquote {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+  font-size: clamp(1.3rem, 4vw, 2rem);
+  line-height: 1.5;
+  color: var(--text);
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+/* NAV */
+.sticky-nav {
+  position: fixed;
+  top: 1rem;
+  right: 1.5rem;
+  z-index: 100;
+  background: rgba(10,10,10,0.9);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  backdrop-filter: blur(10px);
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+
+.nav-title { color: var(--accent); margin-bottom: 8px; font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; }
+.nav-link { display: block; color: var(--muted); text-decoration: none; padding: 3px 0; transition: color 0.2s; cursor: pointer; font-size: 9px; }
+.nav-link:hover { color: var(--text); }
+
+/* HORIZONTAL RULE */
+hr.section-hr { border: none; border-top: 1px solid var(--border); margin: 3rem 0; }
+
+/* APPLICATION SECTION */
+.app-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.app-item { background: var(--bg3); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
+.app-context { font-family: 'Space Mono', monospace; font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.app-desc { font-size: 0.875rem; color: #aaa; line-height: 1.5; }
+
+/* DIRECTION COLORS */
+.d1 { --dc: #ff4d1c; }
+.d2 { --dc: #7eb8e8; }
+.d3 { --dc: #e8c97e; }
+.d4 { --dc: #a78bfa; }
+.d5 { --dc: #34d399; }
+.d6 { --dc: #f87171; }
+.d7 { --dc: #fb923c; }
+.d8 { --dc: #22d3ee; }
+.d9 { --dc: #e879f9; }
+.d10 { --dc: #a3e635; }
+
+.direction-card .direction-tag { background: color-mix(in srgb, var(--dc) 15%, transparent); color: var(--dc); border: 1px solid color-mix(in srgb, var(--dc) 30%, transparent); }
+.direction-card .slogan-block { border-left-color: var(--dc); }
+.direction-card .slogan-text { color: var(--dc); }
+.direction-name { color: var(--text); }
+
+/* SCROLL ANIMATION */
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: none; }
+</style>
+</head>
+<body>
+
+<nav class="sticky-nav" id="nav">
+  <div class="nav-title">Magma Branding</div>
+  <a class="nav-link" onclick="scrollTo('#directions')">10 Direções</a>
+  <a class="nav-link" onclick="scrollTo('#top3')">Top 3</a>
+  <a class="nav-link" onclick="scrollTo('#comparison')">Comparativo</a>
+  <a class="nav-link" onclick="scrollTo('#extras')">Extras</a>
+  <a class="nav-link" onclick="scrollTo('#conclusion')">Conclusão</a>
+</nav>
+
+<!-- CAPA -->
+<div class="cover">
+  <div class="cover-bg"></div>
+  <div class="lava-orb lava-orb-1"></div>
+  <div class="lava-orb lava-orb-2"></div>
+  <div class="lava-orb lava-orb-3"></div>
+  <div class="cover-content">
+    <div class="agency-tag">Documento de Branding Estratégico Premium</div>
+    <h1><span>Magma</span><br>Soluções Digitais</h1>
+    <p class="cover-subtitle">10 Direções Criativas · Análise Comparativa · Visão de Futuro</p>
+    <div class="divider"></div>
+    <div class="cover-meta">
+      <div class="meta-item">
+        <div class="meta-label">Fundadores</div>
+        <div class="meta-value">Mateus · Guilherme · Maíra</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Segmento</div>
+        <div class="meta-value">Soluções Digitais B2B</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Versão</div>
+        <div class="meta-value">1.0 · 2025</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section>
+  <div class="container">
+    <div class="section-label">Contexto Estratégico</div>
+    <h2 class="section-title">A força que nasce<br>de dentro.</h2>
+    <p class="section-intro">
+      Magma não é apenas um nome. É uma declaração de origem — três pessoas que escolheram transformar energia interna em criação real. Este documento apresenta dez direções criativas completamente distintas, cada uma explorando um ângulo diferente dessa potência latente. Não há resposta certa. Há a direção que faz a Magma ser <em>inconfundível</em>.
+    </p>
+    <div class="attrs-grid">
+      <div class="attr-block">
+        <div class="attr-label">Origem do nome</div>
+        <div class="attr-value"><strong>MA</strong>teus + <strong>G</strong>uilherme + <strong>MA</strong>íra = MAGMA.<br>Uma sigla que virou símbolo geológico de transformação e criação.</div>
+      </div>
+      <div class="attr-block">
+        <div class="attr-label">Missão emocional</div>
+        <div class="attr-value">Ser a empresa de tecnologia onde as pessoas querem <strong>estar</strong> — não apenas contratar. Parceira, não fornecedora.</div>
+      </div>
+      <div class="attr-block">
+        <div class="attr-label">Tensão criativa central</div>
+        <div class="attr-value"><strong>Calor + Precisão.</strong> A lava é caótica em sua origem, mas constrói montanhas com o tempo. Criatividade que entrega resultado.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 DIREÇÕES -->
+<section id="directions">
+  <div class="container">
+    <div class="section-label">As Dez Direções Criativas</div>
+    <h2 class="section-title">Dez caminhos.<br>Uma marca.</h2>
+    <p class="section-intro">
+      Cada direção é um universo completo — com personalidade, estética, estratégia e posicionamento próprios. Nenhuma é genérica. Todas são executáveis.
+    </p>
+
+    <!-- D1 -->
+    <div class="direction-card d1 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">1</div>
+        <div class="direction-tag">Direção 01</div>
+        <h3 class="direction-name">LAVA PRIMA</h3>
+        <p class="direction-concept">O estúdio que cria o que ainda não existe — arte digital com alma científica</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"Antes de toda forma, existe Magma."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            Todo continente começa como magma. Toda empresa começa como uma ideia. Nós somos o ponto entre os dois — onde o potencial encontra a engenharia e a forma encontra o propósito. Não construímos software. Construímos o substrato digital de negócios que vão durar décadas.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value">A Magma como <strong>matéria prima criativa</strong> da era digital. Antes de qualquer produto, existe uma força formadora. A empresa se posiciona como essa força para o negócio do cliente.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Personalidade</div>
+            <div class="attr-value">Criadora. Profunda. Confiante sem arrogância. Fala como um artista que também é engenheiro — com precisão e sensibilidade ao mesmo tempo.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Arquétipos da Marca</div>
+            <div class="attr-value"><strong>Criador + Sábio.</strong> A Magma cria mundos digitais (Criador) com domínio técnico profundo (Sábio). Inspira pela execução, não pelo discurso.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Tom de Voz</div>
+            <div class="attr-value">Direto, poético, sem floreios desnecessários. Usa metáforas geológicas com naturalidade. Nunca usa jargão técnico gratuito. Explica o complexo com elegância.</div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Dark luxury geológico.</strong> Fundo quase preto (#080808), texturas de rocha vulcânica, filetes de lava incandescente em laranja (#FF4D1C) e âmbar (#E8A23A). Contrastes extremos. Tipografia grande, editorial, agressiva no título e delicada no corpo.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Paleta de Cores</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#080808"></div><div class="color-code">#080808</div><div class="color-name">Obsidiana</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FF4D1C"></div><div class="color-code">#FF4D1C</div><div class="color-name">Lava</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#E8A23A"></div><div class="color-code">#E8A23A</div><div class="color-name">Âmbar</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#F0EDE8"></div><div class="color-code">#F0EDE8</div><div class="color-name">Cinza quente</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#2A1A0A"></div><div class="color-code">#2A1A0A</div><div class="color-name">Basalto</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Tipografia</div>
+            <div class="attr-value">
+              <strong>Display:</strong> Syne ExtraBold — brutalmente geométrica, cheia de personalidade.<br>
+              <strong>Corpo:</strong> DM Sans Light — leveza que contrasta com o peso do display.<br>
+              <strong>Acento:</strong> Instrument Serif Italic — para momentos emocionais/poéticos.
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Ideia de Logo</div>
+            <div class="attr-value">
+              A letra <strong>M</strong> estilizada como uma forma geológica em corte transversal — mostrando camadas. Alternativamente: o símbolo ∆ (delta, mudança) combinado com a letra M, em traço fino sobre fundo escuro. Uma única chama angular como ícone isolado.
+            </div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Website</div>
+            <div class="attr-value">Dark mode total. Abertura com animação de lava em WebGL ou CSS. Scroll horizontal para mostrar casos de sucesso como "erupções" de resultado. Sem hero genérico — começa com uma pergunta: "O que você quer criar?"</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Redes Sociais</div>
+            <div class="attr-value">Posts de fundo escuro com textura vulcânica, tipografia grande e frases de impacto. Reels mostrando o processo criativo como "transformação do bruto ao refinado".</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Cartões de Visita</div>
+            <div class="attr-value">Papel texturizado escuro (tipo linho preto). Impressão em hot stamping dourado/cobre. Frente: apenas o logo. Verso: nome + contato em tipografia fina. Encaixado em envelope kraft.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Apresentações</div>
+            <div class="attr-value">Template escuro com divisores de lava entre seções. Cada slide de dados tem um "fundo vulcânico" sutil. Tipografia grande. Poucos elementos por slide — máximo impacto visual.</div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Como evita ser genérica</div>
+            <div class="attr-value">Enquanto concorrentes usam azul corporativo e ícones de engrenagem, a Lava Prima usa estética de arte digital premium. Parece um <em>estúdio criativo de alto padrão</em>, não uma empresa de TI.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Como transmite confiança</div>
+            <div class="attr-value">Pelo domínio estético: quem cuida tão bem da própria identidade, cuida bem do projeto do cliente. A obsessão com detalhe visual é lida como obsessão com qualidade técnica.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Como escala para grandes empresas</div>
+            <div class="attr-value">A linguagem dark luxury é naturalmente premium. À medida que o portfólio cresce, a marca não precisa mudar — apenas mostrar projetos maiores na mesma estética elegante.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Diferenciais Estratégicos</div>
+            <div class="attr-value">Única empresa de TI na região com estética de agência criativa. Polariza: clientes conservadores podem rejeitar, mas clientes que entendem de marca vão <em>querer</em> trabalhar com ela.</div>
+          </div>
+        </div>
+        <div class="risk-block">
+          <div class="risk-label">⚠ Riscos</div>
+          <p class="risk-text">A estética muito "artística" pode afastar PMEs mais conservadoras que ainda associam escuro com "menor credibilidade". A comunicação poética pode parecer pouco objetiva para gestores técnicos. Exige consistência rigorosa — qualquer aplicação barata quebra o posicionamento luxury.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- D2 -->
+    <div class="direction-card d2 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">2</div>
+        <div class="direction-tag">Direção 02</div>
+        <h3 class="direction-name">TECTÔNICA</h3>
+        <p class="direction-concept">Tecnologia como força de transformação — séria, precisa, inevitável</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"Transformação não é opção. É tectônica."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            Placas tectônicas não pedem permissão. Elas movem continentes porque é a natureza delas. Nós somos a força de transformação digital dos negócios que escolhem não ficar parados. Trabalhamos com aqueles que entendem que evoluir não é uma escolha estratégica — é sobrevivência. E nós tornamos essa evolução precisa, controlada e duradoura.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value">A Magma como <strong>força inevitável de transformação</strong>. Assim como a tectônica de placas remodela continentes, a empresa remodela negócios digitalmente. Posicionamento B2B mais sério e assertivo.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Personalidade</div>
+            <div class="attr-value">Assertiva. Direta. Confiante. Estratégica. Fala com autoridade sem precisar gritar. Tem a tranquilidade de quem sabe o que faz e por que funciona.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Arquétipos</div>
+            <div class="attr-value"><strong>Governante + Herói.</strong> A marca lidera pela competência (Governante) e enfrenta os problemas do cliente de frente (Herói). Inspira confiança antes de inspirar encantamento.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Tom de Voz</div>
+            <div class="attr-value">Preciso, estratégico, com dados e substância. Zero floreio. Frases curtas com peso. Pensa como CFO, fala como CMO. Usa números e resultados como argumento.</div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Corporate-forward brutalista.</strong> Azul marinho profundo + branco frio + toques de laranja como acento de energia. Grid rigoroso. Tipografia sem serifa, bold, com kerning milimétrico. Linhas de base sempre alinhadas. Aspecto de relatório técnico de alto padrão.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Paleta de Cores</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#0D1B2A"></div><div class="color-code">#0D1B2A</div><div class="color-name">Profundidade</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#1B3A5C"></div><div class="color-code">#1B3A5C</div><div class="color-name">Tectônico</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FF5722"></div><div class="color-code">#FF5722</div><div class="color-name">Fissura</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#F5F5F0"></div><div class="color-code">#F5F5F0</div><div class="color-name">Calcário</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#8A9BB0"></div><div class="color-code">#8A9BB0</div><div class="color-name">Granito</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Tipografia</div>
+            <div class="attr-value">
+              <strong>Display:</strong> Neue Haas Grotesk ou Aktiv Grotesk — precisão suíça, autoridade sem ornamento.<br>
+              <strong>Corpo:</strong> IBM Plex Sans — tecnológico e legível.<br>
+              <strong>Acento:</strong> Espaçamento generoso entre títulos e subtítulos.
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Ideia de Logo</div>
+            <div class="attr-value">
+              Wordmark "MAGMA" em caixa alta, tracking negativo (-0.05em). A letra A central com um detalhe sutil de fissura ou linha diagonal de corte. Ícone isolado: um losango partido ao meio com linha diagonal — representando a placa em movimento.
+            </div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Website</div>
+            <div class="attr-value">Luz branca com fundo azul marinho. Layout em grid de 12 colunas visíveis. Seção de resultados com números animados em destaque. Case studies apresentados como "relatórios executivos". CTAs diretos: "Falar com um especialista".</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Como escala</div>
+            <div class="attr-value">A estética "corporate premium" é a lingua franca de empresas médias e grandes. Quando a Magma crescer, não precisará mudar o visual — apenas a escala dos projetos mostrados.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Como transmite confiança</div>
+            <div class="attr-value">Pelo vocabulário visual de empresas referência: McKinsey, Figma, Linear. O cliente sente que está contratando uma empresa que joga no nível das maiores — mesmo que seja uma startup.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Riscos</div>
+            <div class="attr-value" style="color:#cc8888;">Pode soar fria demais para PMEs que buscam parceiros, não fornecedores. Risco de não parecer diferente de grandes consultorias. Exige executivos com visão estratégica como interlocutores.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D3 -->
+    <div class="direction-card d3 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">3</div>
+        <div class="direction-tag">Direção 03</div>
+        <h3 class="direction-name">ERUPÇÃO CRIATIVA</h3>
+        <p class="direction-concept">O estúdio caloroso que transforma negócios com energia, cor e personalidade</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"Sua empresa no pico. Sempre em erupção."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            Tecnologia não tem que ser cinza. Não tem que ser séria demais. Não tem que ser distante. A gente quer trabalhar com você, não para você. Trazer energia de estúdio criativo para dentro dos seus processos. Fazer seu negócio brilhar — com raiz técnica, calor humano e resultado concreto. Isso é Magma. Quente. Vivo. Seu.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value">A Magma como <strong>estúdio criativo-tecnológico acolhedor</strong>. Menos empresa de TI, mais parceiro criativo que entende de negócio. Inspira a sensação de trabalhar com amigos talentosos.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Personalidade</div>
+            <div class="attr-value">Energética. Calorosa. Divertida mas séria nos resultados. Como o Google na sua época mais criativa — acessível, humana, mas com tecnologia de ponta.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Arquétipos</div>
+            <div class="attr-value"><strong>Criador + Amigo/Parceiro.</strong> A marca cria soluções incríveis (Criador) com a proximidade de um parceiro de negócio de confiança (Amigo). Cria pertencimento e fidelidade emocional.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Bold colorful editorial.</strong> Paleta quente com laranja, vermelho-tijolo e amarelo-ouro. Tipografia expressiva, layouts assimétricos, ilustrações orgânicas. Parece uma mistura de Mailchimp, Monzo e Figma — mas com calor brasileiro.</div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Paleta de Cores</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#FF4F00"></div><div class="color-code">#FF4F00</div><div class="color-name">Lava viva</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FFBC42"></div><div class="color-code">#FFBC42</div><div class="color-name">Flama</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FFF8F0"></div><div class="color-code">#FFF8F0</div><div class="color-name">Branco quente</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#1A1A1A"></div><div class="color-code">#1A1A1A</div><div class="color-name">Carvão</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#E84855"></div><div class="color-code">#E84855</div><div class="color-name">Rubí</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Tipografia</div>
+            <div class="attr-value">
+              <strong>Display:</strong> Syne ExtraBold — caráter forte, contemporâneo.<br>
+              <strong>Corpo:</strong> DM Sans Regular — amigável, leve, legível.<br>
+              <strong>Destaque:</strong> Grandes números e datas em Syne para criar tensão visual.
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Logo</div>
+            <div class="attr-value">Wordmark "magma" em caixa baixa (gera proximidade). A letra "g" com um detalhe de espiral ascendente representando energia em movimento. Cores alternadas entre laranja e carvão dependendo do contexto.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Redes Sociais</div>
+            <div class="attr-value">Fundo branco quente com elementos gráficos expressivos. Carrosséis que contam histórias de transformação. Stories com bastidores do processo. Tom humano, levemente informal, mas sempre inteligente.</div>
+          </div>
+        </div>
+        <div class="risk-block">
+          <div class="risk-label">⚠ Riscos</div>
+          <p class="risk-text">A energia exuberante pode parecer imatura para decisores de grandes empresas. A estética colorida exige muito cuidado para não virar "bagunça visual". O tom amigável pode comprometer a percepção de autoridade técnica necessária para vender serviços como cybersegurança.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- D4 -->
+    <div class="direction-card d4 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">4</div>
+        <div class="direction-tag">Direção 04</div>
+        <h3 class="direction-name">CÂMARA DE MAGMA</h3>
+        <p class="direction-concept">A empresa como ecossistema vivo — onde cada projeto ferve antes de emergir perfeito</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"Construído sob pressão. Entregue com precisão."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            Uma câmara de magma não é caos. É pressão controlada. É o ambiente onde forças imensas se acumulam até que algo extraordinário emerge. A Magma é esse ambiente para o seu negócio. Aqui, cada projeto passa por pressão máxima de engenharia, criatividade e estratégia — antes de emergir como algo que vai durar.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value">A metáfora da câmara de magma como <strong>processo interno de excelência</strong>. A empresa não entrega rápido — entrega certo. Posiciona o rigor metodológico como diferencial.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Personalidade</div>
+            <div class="attr-value">Rigorosa. Metódica. Artesanal. Orgulhosa da craft. Como uma destilaria premium — demora o tempo certo, e o resultado fala por si só.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Arquétipos</div>
+            <div class="attr-value"><strong>Artesão + Sábio.</strong> Valoriza o processo (Artesão) e o conhecimento profundo (Sábio). A marca inspira confiança pela metodologia, não pelo marketing.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Dark scientific editorial.</strong> Roxo profundo + lavanda + ouro. Elementos de diagramas técnicos estilizados como arte. Grid de blueprint. Parece um laboratório de elite disfarçado de estúdio.</div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Paleta</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#1A0A2E"></div><div class="color-code">#1A0A2E</div><div class="color-name">Câmara</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#7B4FBF"></div><div class="color-code">#7B4FBF</div><div class="color-name">Pressão</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#D4A843"></div><div class="color-code">#D4A843</div><div class="color-name">Ouro</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#E8E0F0"></div><div class="color-code">#E8E0F0</div><div class="color-name">Cristal</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FF5C87"></div><div class="color-code">#FF5C87</div><div class="color-name">Calor</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Logo</div>
+            <div class="attr-value">Um símbolo de câmara circular em corte transversal — círculo externo com raios que convergem para um núcleo brilhante. Abstracto mas claramente geológico. Extremamente único no mercado de TI.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Aplicação Website</div>
+            <div class="attr-value">Escuro, com seções que revelam o processo interno da empresa como "camadas geológicas". Animações sutis de partículas. Cada serviço apresentado com diagrama técnico-artístico. Nenhum elemento desnecessário.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Como escala</div>
+            <div class="attr-value">O posicionamento de "excelência metodológica" é o mais respeitado por grandes empresas. Quanto maior o projeto, mais valiosa a câmara. Perfeita para conquistar mercado enterprise com o crescimento.</div>
+          </div>
+        </div>
+        <div class="risk-block">
+          <div class="risk-label">⚠ Riscos</div>
+          <p class="risk-text">A percepção de "demora o tempo certo" pode ser usada contra a empresa em negociações de prazo. O visual mais abstrato e científico exige cliente com maturidade estética. Pode ser difícil de executar sem designer de nível sênior consistente.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- D5 -->
+    <div class="direction-card d5 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">5</div>
+        <div class="direction-tag">Direção 05</div>
+        <h3 class="direction-name">DIGITAL VERDE-VIVA</h3>
+        <p class="direction-concept">Tecnologia orgânica, sustentável e humana — o antídoto ao digital frio</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"Tecnologia que cresce com você."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            A tecnologia mais poderosa é aquela que parece viva. Que se adapta, cresce, evolui com o negócio. Construímos sistemas que respiram — não peças de software engessadas. Somos o digital que tem raiz. Que brotou de três pessoas que acreditaram que criar algo próprio é mais poderoso do que servir aos outros. E agora queremos essa mesma força para o seu negócio.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value">Tecnologia como <strong>organismo vivo</strong>. A Magma cria sistemas que crescem com o cliente. Foco em sustentabilidade digital, adaptabilidade e longevidade. Diferencia pelo cuidado, não pela potência.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Personalidade</div>
+            <div class="attr-value">Cuidadosa. Próxima. Honesta. Sustentável. Fala como um amigo que também é expert. Prefere explicar a impressionar. Nunca usa tecnicismo para intimidar.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Organic digital.</strong> Verde escuro + off-white + detalhes em verde-lima elétrico. Texturas orgânicas (folhas, raízes, crescimento). Layout assimétrico e respeitoso. Parece uma marca de bem-estar que também faz software.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Paleta</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#0A2014"></div><div class="color-code">#0A2014</div><div class="color-name">Floresta</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#1A5C35"></div><div class="color-code">#1A5C35</div><div class="color-name">Musgo</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#7CEB4A"></div><div class="color-code">#7CEB4A</div><div class="color-name">Broto</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#F5F2EA"></div><div class="color-code">#F5F2EA</div><div class="color-name">Terra clara</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#D4A843"></div><div class="color-code">#D4A843</div><div class="color-name">Âmbar</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Diferencial</div>
+            <div class="attr-value">No mercado de TI dominado por azuis e cinzas, o verde orgânico chama atenção imediata. Remete à sustentabilidade digital — tema emergente importante para empresas modernas com ESG.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Risco</div>
+            <div class="attr-value" style="color:#cc8888;">A metáfora "verde/orgânico" pode não traduzir bem para serviços como cybersegurança e infraestrutura. Pode parecer "empresa de apps de bem-estar" ao invés de empresa técnica robusta.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D6 -->
+    <div class="direction-card d6 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">6</div>
+        <div class="direction-tag">Direção 06</div>
+        <h3 class="direction-name">CÓDIGO DE ORIGEM</h3>
+        <p class="direction-concept">A marca como manifesto de fundadores — tecnologia com história, com rosto e com alma</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"Feito por quem escolheu criar."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            Mateus. Guilherme. Maíra. Três nomes. Uma decisão. Largar a cadeira de funcionário para construir algo que ainda não existe. A Magma não nasceu de um plano de negócios. Nasceu de um desejo real: de criar, de ter orgulho, de construir junto. E essa origem não é detalhe — é o nosso maior diferencial. Toda linha de código que escrevemos tem a assinatura de quem acredita no que faz.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value">A <strong>história dos fundadores como DNA da marca</strong>. Transparência radical sobre quem são as pessoas por trás do produto. Humaniza o B2B e cria conexão emocional genuína — algo raro em empresas de tecnologia.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Arquétipos</div>
+            <div class="attr-value"><strong>Herói + Explorador.</strong> A jornada dos fundadores é a narrativa central. Quem contrata a Magma está apoiando pessoas reais que fizeram uma escolha corajosa. Gera cumplicidade.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Documentary editorial.</strong> Fotografias reais, tipografia jornalística, paleta neutra quente. Parece um documentário de fundadores da Netflix — autêntico, narrativo, real. Design com alma, não com template.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Paleta</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#1C1410"></div><div class="color-code">#1C1410</div><div class="color-name">Âncora</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#C84B31"></div><div class="color-code">#C84B31</div><div class="color-name">Chama viva</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#F2E8DA"></div><div class="color-code">#F2E8DA</div><div class="color-name">Papel</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#8C7355"></div><div class="color-code">#8C7355</div><div class="color-name">Caramelo</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#2D4A3E"></div><div class="color-code">#2D4A3E</div><div class="color-name">Musgo</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Website</div>
+            <div class="attr-value">Abre com uma linha do tempo visual da história dos fundadores. "Quem somos" não é uma página — é o centro de toda a comunicação. Cada serviço explicado pela perspectiva de quem o executa.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Redes Sociais</div>
+            <div class="attr-value">Conteúdo de bastidores é a alma. Fotos reais do trabalho, dos processos, das descobertas. LinkedIn com artigos dos fundadores sobre aprendizados reais. Autenticidade como estratégia.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Diferencial</div>
+            <div class="attr-value">Praticamente nenhuma empresa de TI no Brasil faz isso bem. A narrativa de fundadores autêntica é o maior diferencial no mercado de PMEs, que preferem contratar pessoas, não logos.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Risco</div>
+            <div class="attr-value" style="color:#cc8888;">Exige extrema autenticidade e consistência. Qualquer ação que contradiga a narrativa de "escolhemos criar" (atendimento ruim, comunicação fria) cria dissonância grave. Fica mais difícil de escalar sem os fundadores na linha de frente.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D7 -->
+    <div class="direction-card d7 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">7</div>
+        <div class="direction-tag">Direção 07</div>
+        <h3 class="direction-name">TERMINAL QUENTE</h3>
+        <p class="direction-concept">O charme tech-nerd elevado ao extremo — para a nova geração de clientes digitais</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"// Construindo o que importa."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            Crescemos olhando para terminais. Aprendemos que uma linha de código no lugar certo muda tudo. Não somos consultores de PowerPoint — somos construtores. Cada projeto começa com um problema real e termina com algo que funciona de verdade, no mundo real, todos os dias. Sem glamour. Com orgulho.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value"><strong>Hacker culture elevada ao premium</strong>. Estética de terminal de código levada ao design editorial sofisticado. Apela para clientes tech-savvy — startups, fintechs, scale-ups — que valorizam o "construído por devs de verdade".</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Neo-terminal.</strong> Fundo escuro com tipografia monospace como elemento gráfico principal. Verde-phosphor ou âmbar como cor de acento. Sem ornamentos. A beleza vem da funcionalidade e da precisão.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Paleta</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#0A0E0A"></div><div class="color-code">#0A0E0A</div><div class="color-name">Terminal</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FF6B35"></div><div class="color-code">#FF6B35</div><div class="color-name">Exec</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#3DFF87"></div><div class="color-code">#3DFF87</div><div class="color-name">Output</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FFFFF0"></div><div class="color-code">#FFFFF0</div><div class="color-name">Prompt</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#4A4A4A"></div><div class="color-code">#4A4A4A</div><div class="color-name">Comment</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Tipografia</div>
+            <div class="attr-value">
+              <strong>Display/Mono:</strong> Space Mono ou JetBrains Mono — o código como elemento gráfico.<br>
+              <strong>Corpo:</strong> DM Sans — contraste necessário para leitura longa.<br>
+              Títulos escritos como comentários de código: <em>// Nossos serviços</em>
+            </div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Logo</div>
+            <div class="attr-value">O símbolo ">" (prompt do terminal) antes do nome. Ou o underscore piscante como ícone de "ativo, funcionando". Simples, poderoso, inconfundível para quem entende de tech.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Website</div>
+            <div class="attr-value">Parece um terminal interativo. Seções reveladas como se alguém estivesse digitando. Easter eggs em código para devs que inspecionarem o HTML. Documentação técnica como conteúdo de marketing.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Diferencial</div>
+            <div class="attr-value">A única empresa de TI que faz clientes tech dizerem "cara, esse site é incrível" antes mesmo de ver o portfólio. Credibilidade técnica imediata sem precisar provar nada.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Risco</div>
+            <div class="attr-value" style="color:#cc8888;">Nicho muito específico. PMEs tradicionais (restaurantes, escritórios de advocacia, comércio) podem se sentir excluídas por não entender a estética. Limita o público inicial de forma significativa.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D8 -->
+    <div class="direction-card d8 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">8</div>
+        <div class="direction-tag">Direção 08</div>
+        <h3 class="direction-name">ARQUITETURA VIVA</h3>
+        <p class="direction-concept">Construção digital como arquitetura — com plantas, estrutura, beleza e longevidade</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"Estruturas digitais que ficam de pé."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            Um arquiteto não entrega uma parede. Entrega um espaço que muda como você vive. Nós fazemos o mesmo com tecnologia. Não entregamos sistemas. Entregamos arquitetura digital — pensada para crescer, para durar, para ser usada todos os dias com prazer. Construída desde a fundação. Com magma no núcleo.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value">Software como <strong>arquitetura digital</strong>. A empresa projeta estruturas tecnológicas com a mentalidade de um arquiteto — pensando em função, forma, durabilidade e experiência humana.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Blueprint premium.</strong> Azul petróleo + branco frio + detalhes em ciano elétrico. Elementos de plantas arquitetônicas estilizadas. Grid rigoroso. Parece a Mies van der Rohe se tivesse criado uma startup.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Paleta</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#0B1A2E"></div><div class="color-code">#0B1A2E</div><div class="color-name">Planta</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#00B4D8"></div><div class="color-code">#00B4D8</div><div class="color-name">Ciano</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FF6B35"></div><div class="color-code">#FF6B35</div><div class="color-name">Magma</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#F0F4F8"></div><div class="color-code">#F0F4F8</div><div class="color-name">Papel técnico</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#4A6FA5"></div><div class="color-code">#4A6FA5</div><div class="color-name">Estrutura</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Diferencial</div>
+            <div class="attr-value">A metáfora arquitetônica é forte em B2B porque CEOs e gestores entendem que uma má fundação custa caro. Posiciona a Magma como empresa que pensa longo prazo — não remendo rápido.</div>
+          </div>
+        </div>
+        <div class="risk-block">
+          <div class="risk-label">⚠ Riscos</div>
+          <p class="risk-text">A metáfora arquitetônica pode sugerir processos lentos e onerosos para clientes que precisam de agilidade. O blue-heavy pode parecer muito corporativo para startups criativas.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- D9 -->
+    <div class="direction-card d9 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">9</div>
+        <div class="direction-tag">Direção 09</div>
+        <h3 class="direction-name">NÚCLEO PULSANTE</h3>
+        <p class="direction-concept">A marca como centro de energia de um ecossistema — parceira estratégica, não prestadora</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"No centro do que você quer construir."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            As melhores empresas de tecnologia do mundo não são fornecedoras — são parceiras que ficam no núcleo das decisões. A Magma não quer ser a empresa que você contrata para um projeto. Quer ser o núcleo pulsante da sua infraestrutura digital — sempre presente, sempre evoluindo, sempre alinhada com o seu crescimento.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value">A Magma como <strong>parceira estratégica recorrente</strong>. Posiciona o modelo de relacionamento de longo prazo como proposta de valor. Vende continuidade e proximidade, não projetos pontuais.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Neon-organic futurista.</strong> Preto profundo + magenta elétrico + elementos de circuito orgânico. Formas que lembram sinapses neurais ou raízes digitais. Parece Spotify se encontrasse com uma empresa de infraestrutura crítica.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Paleta</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#080810"></div><div class="color-code">#080810</div><div class="color-name">Núcleo</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#E040FB"></div><div class="color-code">#E040FB</div><div class="color-name">Pulso</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FF4D1C"></div><div class="color-code">#FF4D1C</div><div class="color-name">Magma</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FFFFFF"></div><div class="color-code">#FFFFFF</div><div class="color-name">Sinal</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#2D1A3E"></div><div class="color-code">#2D1A3E</div><div class="color-name">Profundo</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Diferencial e Risco</div>
+            <div class="attr-value">
+              <strong style="color:#e879f9;">Diferencial:</strong> Nenhuma empresa de TI da região tem estética de tech-startup global. Posiciona fortemente para clientes modernos.<br><br>
+              <strong style="color:#cc4444;">Risco:</strong> Magenta/roxo neon é arriscado em mercados conservadores. Pode parecer "jovem demais" para setores tradicionais.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D10 -->
+    <div class="direction-card d10 fade-in">
+      <div class="direction-header">
+        <div class="direction-number">10</div>
+        <div class="direction-tag">Direção 10</div>
+        <h3 class="direction-name">MAGMA BRANCA</h3>
+        <p class="direction-concept">O minimalismo radical como declaração de confiança absoluta na substância</p>
+      </div>
+      <div class="direction-body">
+        <div class="slogan-block">
+          <div class="slogan-label">Slogan</div>
+          <div class="slogan-text">"Menos ruído. Mais resultado."</div>
+        </div>
+        <div class="manifesto-block">
+          <div class="attr-label">Manifesto</div>
+          <p class="manifesto-text">
+            As empresas que mais confiam no que fazem não precisam gritar. A Magma acredita que o melhor design é o que não atrapalha o trabalho. Que o melhor código é o que você não percebe que existe. Que a melhor parceria tecnológica é aquela que simplesmente funciona — todos os dias, sem drama, sem ruído. Só resultado.
+          </p>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Conceito Central</div>
+            <div class="attr-value"><strong>Minimalismo como posicionamento de elite</strong>. Quando você tem confiança absoluta no que faz, não precisa de visual barulhento. A austeridade estética comunica competência máxima — como Apple, Linear, Notion.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Estilo Visual</div>
+            <div class="attr-value"><strong>Ultra-minimal editorial.</strong> Branco frio + preto absoluto + um único acento de cor (laranja Magma em momentos estratégicos). Tipografia grande, espaçamento generoso, zero decoração. Cada elemento tem razão de existir ou não existe.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Paleta</div>
+            <div class="attr-value">
+              <div class="palette-row">
+                <div class="color-chip"><div class="color-swatch" style="background:#FFFFFF; border: 1px solid #333"></div><div class="color-code">#FFFFFF</div><div class="color-name">Vazio</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#0A0A0A"></div><div class="color-code">#0A0A0A</div><div class="color-name">Absoluto</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#FF4D1C"></div><div class="color-code">#FF4D1C</div><div class="color-name">Magma</div></div>
+                <div class="color-chip"><div class="color-swatch" style="background:#F5F5F5"></div><div class="color-code">#F5F5F5</div><div class="color-name">Silêncio</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Tipografia</div>
+            <div class="attr-value">
+              <strong>Display:</strong> Editorial New ou Canela — serifa contemporânea elegantíssima.<br>
+              <strong>Corpo:</strong> DM Sans — leveza e legibilidade.<br>
+              <strong>Sistema:</strong> Tamanhos extremos (72px+ em títulos, 14px em corpo). O contraste de escala como único ornamento.
+            </div>
+          </div>
+        </div>
+        <div class="attrs-grid">
+          <div class="attr-block">
+            <div class="attr-label">Logo</div>
+            <div class="attr-value">Wordmark tipográfico puro. "Magma" em serifa contemporânea. Zero ícone na versão principal. O ponto laranja — único detalhe cromático — no final ou como separador entre Magma e Soluções. A contenção é o statement.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Como escala</div>
+            <div class="attr-value">O minimalismo de alto padrão funciona em qualquer escala — de PME a enterprise. É a linguagem que grandes empresas respeitam porque associam ao profissionalismo máximo.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Diferencial</div>
+            <div class="attr-value">No mercado brasileiro de TI, onde todos tentam parecer "dinâmicos" com gradientes e ícones 3D, a austeridade visual é radicalmente diferente. Parece uma empresa europeia de elite em contexto local.</div>
+          </div>
+          <div class="attr-block">
+            <div class="attr-label">Risco</div>
+            <div class="attr-value" style="color:#cc8888;">O minimalismo mal executado parece preguiça, não sofisticação. Exige designers excepcionais para a distinção ser clara. Pode parecer "vazio" para clientes que ainda associam quantidade visual com valor.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TOP 3 -->
+<section id="top3" style="background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+  <div class="container">
+    <div class="section-label">Análise Estratégica</div>
+    <h2 class="section-title">As 3 Direções<br>Mais Poderosas.</h2>
+    <p class="section-intro">
+      Após análise de posicionamento, potencial de mercado, diferenciação competitiva e escalabilidade no contexto brasileiro, as três direções com maior potencial estratégico são:
+    </p>
+
+    <div class="top3-grid">
+      <div class="top3-card" style="border-color: #FF4D1C44; background: linear-gradient(135deg, #1a0a04, #1e1e1e);">
+        <div class="top3-rank" style="color: #FF4D1C;">1</div>
+        <div class="top3-medal">🥇</div>
+        <div class="top3-name" style="color: #FF4D1C;">LAVA PRIMA</div>
+        <p class="top3-desc">A direção mais memorável. Ocupa um espaço completamente vazio no mercado: a empresa de TI com estética de agência criativa premium. Alta diferenciação, excelente escalabilidade e posicionamento desejável.</p>
+      </div>
+      <div class="top3-card" style="border-color: #ff8c5a44; background: linear-gradient(135deg, #1a0f04, #1e1e1e);">
+        <div class="top3-rank" style="color: #ff8c5a;">2</div>
+        <div class="top3-medal">🥈</div>
+        <div class="top3-name" style="color: #ff8c5a;">ERUPÇÃO CRIATIVA</div>
+        <p class="top3-desc">A direção mais humana e acessível. Melhor para o momento inicial da empresa com PMEs. Alta conversão em relacionamento próximo. Evolui naturalmente com o crescimento da empresa.</p>
+      </div>
+      <div class="top3-card" style="border-color: #f5f5f533; background: linear-gradient(135deg, #141414, #1e1e1e);">
+        <div class="top3-rank" style="color: #eee;">3</div>
+        <div class="top3-medal">🥉</div>
+        <div class="top3-name" style="color: #eee;">MAGMA BRANCA</div>
+        <p class="top3-desc">A direção mais escalável e atemporal. Posicionamento de elite que cresce com a empresa sem precisar rebranding. Funciona excepcionalmente em mercado enterprise futuro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARATIVO -->
+<section id="comparison">
+  <div class="container">
+    <div class="section-label">Tabela Comparativa</div>
+    <h2 class="section-title">Posicionamento<br>comparado.</h2>
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Critério</th>
+          <th>Lava Prima</th>
+          <th>Erupção Criativa</th>
+          <th>Magma Branca</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="highlight-col">Memorabilidade</td>
+          <td>⭐⭐⭐⭐⭐ Altíssima — estética única no mercado de TI</td>
+          <td>⭐⭐⭐⭐ Alta — energia e calor deixam impressão</td>
+          <td>⭐⭐⭐⭐ Alta — sofisticação rara no setor</td>
+        </tr>
+        <tr>
+          <td class="highlight-col">Escalabilidade</td>
+          <td>⭐⭐⭐⭐ Dark luxury não tem limite de mercado</td>
+          <td>⭐⭐⭐ Média — requer adaptação para enterprise</td>
+          <td>⭐⭐⭐⭐⭐ Total — funciona em qualquer escala</td>
+        </tr>
+        <tr>
+          <td class="highlight-col">Diferenciação competitiva</td>
+          <td>Máxima — zero concorrente com essa estética em TI</td>
+          <td>Alta — poucos com essa autenticidade e calor</td>
+          <td>Alta — austeridade é rara e admirada no setor</td>
+        </tr>
+        <tr>
+          <td class="highlight-col">Acessibilidade para PMEs</td>
+          <td>Média — pode intimidar PMEs mais conservadoras</td>
+          <td>Máxima — acolhedora e próxima imediatamente</td>
+          <td>Média — pode parecer "fria" para clientes relacionais</td>
+        </tr>
+        <tr>
+          <td class="highlight-col">Facilidade de execução</td>
+          <td>Médio-Difícil — exige consistência impecável</td>
+          <td>Médio — espontaneidade ajuda, mas exige cuidado</td>
+          <td>Difícil — minimalismo mal executado é fatal</td>
+        </tr>
+        <tr>
+          <td class="highlight-col">Impacto psicológico</td>
+          <td>Luxo, exclusividade, criatividade superior</td>
+          <td>Confiança, calor, parceria genuína</td>
+          <td>Competência máxima, sobriedade, elite</td>
+        </tr>
+        <tr>
+          <td class="highlight-col">Fit com os fundadores</td>
+          <td>Perfeito — Mateus (design) define a estética</td>
+          <td>Perfeito — a história dos fundadores é a marca</td>
+          <td>Ótimo — mas exige disciplina constante</td>
+        </tr>
+        <tr>
+          <td class="highlight-col">Risco no mercado BR</td>
+          <td>Médio — dark luxury ainda é nicho no Brasil</td>
+          <td>Baixo — mercado BR valoriza relacionamento</td>
+          <td>Médio — minimalismo pode ser mal-interpretado</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div style="background: var(--surface); border-radius: 16px; padding: 2rem; margin-top: 3rem; border: 1px solid var(--border);">
+      <div class="section-label" style="margin-bottom: 1rem;">Recomendação do Estrategista</div>
+      <p style="font-family: 'DM Serif Display', serif; font-style: italic; font-size: 1.2rem; line-height: 1.8; color: var(--text); margin-bottom: 1.5rem;">
+        "A estratégia mais inteligente para a Magma é uma <strong>fusão entre Lava Prima e Erupção Criativa</strong>, com a Magma Branca como horizonte futuro. Comece com a energia humana e acolhedora da Erupção Criativa no posicionamento e no tom de voz, mas execute com a sofisticação estética da Lava Prima. Assim você conquista PMEs pelo coração e grandes empresas pelo olho."
+      </p>
+      <div class="attrs-grid">
+        <div class="attr-block">
+          <div class="attr-label">Fase 0 — Lançamento (Ano 1)</div>
+          <div class="attr-value">Tom Erupção Criativa + Estética Lava Prima. Proximidade + beleza. Cria buzz em redes e conquista primeiros clientes pela diferença visual.</div>
+        </div>
+        <div class="attr-block">
+          <div class="attr-label">Fase 1 — Crescimento (Anos 2-3)</div>
+          <div class="attr-value">Mantém a estética, adiciona case studies de peso. Tom fica levemente mais estratégico mas nunca perde a humanidade. Portfólio como prova de conceito.</div>
+        </div>
+        <div class="attr-block">
+          <div class="attr-label">Fase 2 — Scale (Anos 4+)</div>
+          <div class="attr-value">Evolui em direção à Magma Branca — mais austero, mais premium, mais enterprise. O calor permanece no atendimento, a sofisticação domina a estética.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXTRAS -->
+<section id="extras" style="background: var(--bg2); border-top: 1px solid var(--border);">
+  <div class="container">
+    <div class="section-label">Visão de Futuro</div>
+    <h2 class="section-title">A Magma além<br>do branding.</h2>
+    <p class="section-intro">
+      Branding não vive só no logo e nas cores — vive em cada ponto de contato entre a empresa e o mundo. Estas são ideias para construir uma marca que não precisa ser apenas vista, mas <em>vivida</em>.
+    </p>
+
+    <div class="extras-grid">
+      <div class="extra-card">
+        <div class="extra-icon">🌋</div>
+        <div class="extra-title">Mascote / Símbolo</div>
+        <div class="extra-desc">Um cristal de obsidiana animado — formado pelo resfriamento do magma. Representa o produto final: algo precioso e resistente nascido de calor intenso. Pode aparecer em loading screens, 404 e momentos de espera como micro-animação.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">🏢</div>
+        <div class="extra-title">Escritório Físico</div>
+        <div class="extra-desc">Mesmo pequeno, o espaço deve ser "instagramável". Paredes de concreto com détail de lava em neon. Uma lousa preta enorme para rabiscar. Mesa de reunião oval de pedra escura. Iluminação quente, não fluorescente. Parece estúdio de design, não sala de TI.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">🎪</div>
+        <div class="extra-title">Presença em Eventos</div>
+        <div class="extra-desc">Stand preto com iluminação laranja-lava. Demonstrações ao vivo de código e automações. Brindes: um cartão semente (planta de magma/vulcão) + pen drive de obsidiana. Não apenas mostrar — ensinar algo no evento. Workshop de 20 minutos sobre automação.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">📱</div>
+        <div class="extra-title">Conteúdo — LinkedIn</div>
+        <div class="extra-desc">Posts semanais: "O que aprendemos construindo X para cliente Y". Série mensal: "Bastidores Magma" — um dia de trabalho real dos fundadores. Artigos técnicos que mostram profundidade. Nunca conteúdo genérico de "dicas de produtividade".</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">🎬</div>
+        <div class="extra-title">Conteúdo — Vídeo</div>
+        <div class="extra-desc">Reels de 60s mostrando automações que impressionam visualmente. Vídeos de "antes e depois" de sistemas. Entrevistas com clientes sobre transformação real. Não precisa de produção cara — precisa de resultado genuíno e boa edição.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">🤝</div>
+        <div class="extra-title">Experiência de Marca</div>
+        <div class="extra-desc">Ao fechar um projeto, enviar um kit "Magma de boas-vindas": caixa preta com cartão manuscrito, guia do projeto em papel especial, e uma pedra vulcânica decorativa. Incomum o suficiente para ser fotografado e compartilhado.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">🔥</div>
+        <div class="extra-title">Cultura Interna</div>
+        <div class="extra-desc">Ritual de onboarding: cada novo colaborador escolhe uma "habilidade de fundação" para desenvolver. Review trimestral chamado "Erupção" — o que criamos, o que explodiu, o que solidificou. Valores vividos, não emoldurados.</div>
+      </div>
+      <div class="extra-card">
+        <div class="extra-icon">📚</div>
+        <div class="extra-title">Conteúdo — Blog/Newsletter</div>
+        <div class="extra-desc">"Magma Digest" — newsletter mensal para clientes e leads com: 1 case de transformação digital, 1 ferramenta de automação que amamos, 1 insight de segurança. Posiciona a empresa como parceira estratégica mesmo fora de contrato.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONCLUSÃO -->
+<section id="conclusion">
+  <div class="container">
+    <div class="section-label">Conclusão Estratégica</div>
+    <h2 class="section-title">O que faz a Magma<br>ser a Magma.</h2>
+
+    <div class="conclusion-hero fade-in">
+      <blockquote>
+        "A Magma vai parecer diferente de tudo que existe no mercado de TI regional não porque vai ser mais colorida ou mais moderna — mas porque vai parecer <em>viva</em>. Como o material que lhe dá nome."
+      </blockquote>
+    </div>
+
+    <div class="attrs-grid" style="margin-top: 3rem;">
+      <div class="attr-block">
+        <div class="attr-label">O caminho recomendado</div>
+        <div class="attr-value">
+          <strong>Estética Lava Prima</strong> como identidade visual permanente. Dark, rica, com personalidade visual de agência premium. Isso diferencia antes mesmo de qualquer palavra ser dita.<br><br>
+          <strong>Tom Erupção Criativa</strong> como voz permanente. Humano, próximo, cálido, inteligente. Clientes de PME se sentem acolhidos. Clientes de grande empresa se sentem respeitados.<br><br>
+          <strong>Posicionamento Câmara de Magma</strong> como argumento de venda. Processo rigoroso, entrega de qualidade, metodologia que dura — comunicada de forma elegante.
+        </div>
+      </div>
+      <div class="attr-block">
+        <div class="attr-label">Os 5 princípios inegociáveis</div>
+        <div class="attr-value">
+          <strong>1. Nunca parecer assistência técnica.</strong> Cada elemento visual e textual deve gritar "estúdio criativo", não "suporte de informática".<br><br>
+          <strong>2. Nunca ser genérico.</strong> Uma cor, uma fonte, um ícone de template destrói anos de construção de marca.<br><br>
+          <strong>3. Sempre ter a história dos fundadores acessível.</strong> É o diferencial que nenhum concorrente pode copiar.<br><br>
+          <strong>4. Tratar cada cliente como parceiro.</strong> A linguagem de "fornecedor" deve ser banida do vocabulário da empresa.<br><br>
+          <strong>5. Crescer a marca com evidências, não promessas.</strong> Case studies reais, números reais, transformações reais.
+        </div>
+      </div>
+    </div>
+
+    <div style="background: linear-gradient(135deg, #1a0a04, #0a0a0a); border-radius: 20px; padding: 3rem; margin-top: 3rem; border: 1px solid #ff4d1c33; text-align: center;">
+      <div class="section-label" style="text-align: center; margin-bottom: 1.5rem;">A promessa final da Magma</div>
+      <p style="font-family: 'Syne', sans-serif; font-size: clamp(1.4rem, 4vw, 2.2rem); font-weight: 700; color: var(--text); line-height: 1.3; margin-bottom: 1.5rem;">
+        Mateus, Guilherme e Maíra não saíram de empregos seguros<br>para construir uma empresa comum.
+      </p>
+      <p style="font-family: 'DM Serif Display', serif; font-style: italic; font-size: 1.2rem; color: var(--accent2); line-height: 1.6;">
+        Saíram para construir algo que ainda não existe no mercado onde atuam:<br>
+        uma empresa de tecnologia com alma de estúdio criativo,<br>rigor de engenharia e calor de parceiros reais.
+      </p>
+      <div class="divider" style="margin: 2.5rem auto;"></div>
+      <p style="font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--accent);">
+        Isso é Magma. Isso é o que nenhum concorrente pode copiar.
+      </p>
+    </div>
+
+    <div style="margin-top: 4rem; text-align: center; padding-bottom: 3rem;">
+      <div class="agency-tag" style="margin-bottom: 1rem;">Documento estratégico de branding · Magma Soluções Digitais</div>
+      <p style="color: var(--muted); font-size: 0.85rem;">Este documento é confidencial e destinado exclusivamente aos fundadores da Magma Soluções Digitais.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+function scrollTo(id) {
+  document.querySelector(id).scrollIntoView({ behavior: 'smooth' });
+}
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
